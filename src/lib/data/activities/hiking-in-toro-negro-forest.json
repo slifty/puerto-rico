@@ -1,0 +1,11 @@
+{
+	"name": "Hiking in Toro Negro Forest",
+	"description": "Hike through a mountain rainforest. Some trails are steep and slippery, so we need to choose carefully.",
+	"url": "https://www.puertoricodaytrips.com/toro-negro-forest",
+	"region": "central-mountains",
+	"estimatedCostDollars": 0,
+	"intensity": 4,
+	"type": "nature",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

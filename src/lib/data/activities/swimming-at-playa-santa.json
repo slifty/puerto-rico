@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Playa Santa",
+	"description": "Cool off at a free beach in Guánica. We can pay extra to rent pedal boats or kayaks.",
+	"url": "https://www.puertoricodaytrips.com/playa-santa",
+	"region": "west",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

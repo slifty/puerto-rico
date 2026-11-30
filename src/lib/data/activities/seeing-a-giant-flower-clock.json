@@ -1,0 +1,11 @@
+{
+	"name": "Seeing a Giant Flower Clock",
+	"description": "See a working clock made of plants in Aibonito, and hear it play music.",
+	"url": "https://www.puertoricodaytrips.com/reloj-de-flores",
+	"region": "central-mountains",
+	"estimatedCostDollars": 25,
+	"intensity": 1,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

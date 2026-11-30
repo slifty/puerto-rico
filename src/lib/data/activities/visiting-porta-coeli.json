@@ -1,0 +1,11 @@
+{
+	"name": "Visiting Porta Coeli",
+	"description": "See religious art in one of the oldest churches in the Americas, in San Germán. Open Wednesday to Sunday. Closed at lunchtime.",
+	"url": "https://www.puertoricodaytrips.com/convento-porta-coeli",
+	"region": "west",
+	"estimatedCostDollars": 19,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

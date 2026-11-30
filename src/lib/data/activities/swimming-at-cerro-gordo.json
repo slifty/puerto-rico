@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Cerro Gordo",
+	"description": "Swim at a curved beach in Vega Alta, then explore the walking path. Open Wednesday to Sunday, and every day in summer.",
+	"url": "https://www.puertoricodaytrips.com/cerro-gordo-beach",
+	"region": "north",
+	"estimatedCostDollars": 5,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

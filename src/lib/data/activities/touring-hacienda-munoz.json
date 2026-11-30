@@ -1,0 +1,11 @@
+{
+	"name": "Touring Hacienda Muñoz",
+	"description": "Learn how coffee grows on a farm in San Lorenzo. Tours run Friday to Sunday, and the one in English is at 10:00.",
+	"url": "https://www.puertoricodaytrips.com/hacienda-munoz-coffee",
+	"region": "east",
+	"estimatedCostDollars": 60,
+	"intensity": 2,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Shopping at a Farmers' Market",
+	"description": "Choose fruit and homemade treats at a market in Old San Juan. It's only open on Saturday mornings.",
+	"url": "https://www.puertoricodaytrips.com/osj-farmers-market",
+	"region": "metro",
+	"estimatedCostDollars": 40,
+	"intensity": 1,
+	"type": "shopping",
+	"duration": "quarter-day",
+	"times": ["morning"]
+}

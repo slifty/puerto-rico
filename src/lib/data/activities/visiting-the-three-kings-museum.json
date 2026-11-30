@@ -1,0 +1,11 @@
+{
+	"name": "Visiting the Three Kings Museum",
+	"description": "Find out how Puerto Rico celebrates Three Kings Day, at a museum in Juana Díaz. Open Wednesday to Sunday until 3:00.",
+	"url": "https://www.puertoricodaytrips.com/three-kings-museum",
+	"region": "south",
+	"estimatedCostDollars": 20,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Trying Ice Cream at Jendys",
+	"description": "Share unusual tropical flavors at an ice cream shop in Caguas. Open Thursday to Sunday.",
+	"url": "https://www.puertoricodaytrips.com/jendys-ice-cream",
+	"region": "metro",
+	"estimatedCostDollars": 20,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["afternoon", "evening"]
+}

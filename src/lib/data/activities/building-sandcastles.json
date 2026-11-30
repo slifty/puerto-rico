@@ -1,0 +1,10 @@
+{
+	"name": "Building Sandcastles",
+	"description": "Work as a team to build the best sandcastle on the beach.",
+	"region": "anywhere",
+	"estimatedCostDollars": 10,
+	"intensity": 2,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

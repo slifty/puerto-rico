@@ -1,0 +1,11 @@
+{
+	"name": "Feeding the Tarpon",
+	"description": "Feed huge fish, look for pelicans, and eat from food trucks at La Guancha in Ponce. The old boardwalk is closed, and weekends are liveliest.",
+	"url": "https://www.puertoricodaytrips.com/la-guancha",
+	"region": "south",
+	"estimatedCostDollars": 40,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["afternoon", "evening"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Visiting Goat Island",
+	"description": "Look across the bay at El Morro from Isla de Cabras. The little fort there may be closed for repairs. Open Wednesday to Sunday.",
+	"url": "https://www.puertoricodaytrips.com/cabras-island-canuelo",
+	"region": "north",
+	"estimatedCostDollars": 4,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Exploring Tortuguero Lagoon",
+	"description": "Walk the trails and look for birds at a quiet lagoon. Open Wednesday to Sunday until 3:00.",
+	"url": "https://www.puertoricodaytrips.com/laguna-tortuguero",
+	"region": "north",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

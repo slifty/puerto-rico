@@ -1,0 +1,11 @@
+{
+	"name": "Shopping at the Friday Market",
+	"description": "Hunt for treats and treasures at a huge market in San Sebastián. It's only open on Fridays, and we need to bring cash.",
+	"url": "https://www.puertoricodaytrips.com/san-sebastian-market",
+	"region": "west",
+	"estimatedCostDollars": 60,
+	"intensity": 2,
+	"type": "shopping",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

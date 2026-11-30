@@ -1,0 +1,10 @@
+{
+	"name": "Making Virgin Piña Coladas",
+	"description": "Blend pineapple and coconut into an alcohol-free version of a famous Puerto Rican drink.",
+	"region": "anywhere",
+	"estimatedCostDollars": 20,
+	"intensity": 1,
+	"type": "home",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

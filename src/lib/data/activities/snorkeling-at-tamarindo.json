@@ -1,0 +1,11 @@
+{
+	"name": "Snorkeling at Tamarindo",
+	"description": "Take the ferry to Culebra and look for sea life at a rocky beach. Everyone needs a float vest because there are no lifeguards.",
+	"url": "https://www.puertoricodaytrips.com/culebra-snorkeling",
+	"region": "vieques-and-culebra",
+	"estimatedCostDollars": 110,
+	"intensity": 4,
+	"type": "water",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

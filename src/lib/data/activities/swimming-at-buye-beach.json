@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Buyé Beach",
+	"description": "Swim in clear water with small waves in Cabo Rojo. There are no lifeguards, and weekends get crowded.",
+	"url": "https://www.puertoricodaytrips.com/buye-beach",
+	"region": "west",
+	"estimatedCostDollars": 10,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

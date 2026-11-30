@@ -1,0 +1,11 @@
+{
+	"name": "Riding Pedal Boats",
+	"description": "Pedal a colorful boat across calm water in Aguadilla. Each boat holds two people. Open on weekend afternoons.",
+	"url": "https://www.puertoricodaytrips.com/discovery-bay-paddle-boat-park",
+	"region": "west",
+	"estimatedCostDollars": 36,
+	"intensity": 3,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["afternoon"]
+}

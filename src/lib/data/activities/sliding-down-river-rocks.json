@@ -1,0 +1,11 @@
+{
+	"name": "Sliding Down River Rocks",
+	"description": "Visit natural waterslides near El Yunque. The path is steep, the rocks are slippery, and the pool is deep. We can't go during or soon after rain.",
+	"url": "https://www.puertoricodaytrips.com/las-paylas",
+	"region": "east",
+	"estimatedCostDollars": 20,
+	"intensity": 4,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

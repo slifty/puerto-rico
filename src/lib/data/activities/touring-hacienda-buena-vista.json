@@ -1,0 +1,11 @@
+{
+	"name": "Touring Hacienda Buena Vista",
+	"description": "See how a waterfall powers the machines at an old coffee farm near Ponce. Most tours are in Spanish, and we need to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/hacienda-buena-vista-coffee",
+	"region": "south",
+	"estimatedCostDollars": 63,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

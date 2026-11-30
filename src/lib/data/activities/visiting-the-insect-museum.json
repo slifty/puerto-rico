@@ -1,0 +1,11 @@
+{
+	"name": "Visiting the Insect Museum",
+	"description": "See a huge insect collection in Río Piedras. Open on weekdays. We need to book a tour and call before we go.",
+	"url": "https://www.puertoricodaytrips.com/upr-insect-museum",
+	"region": "metro",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

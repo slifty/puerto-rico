@@ -1,0 +1,11 @@
+{
+	"name": "Riding the Cataño Ferry",
+	"description": "Take a quick boat ride across San Juan Bay and back. Look for El Morro on the way!",
+	"url": "https://www.puertoricodaytrips.com/catano-ferry",
+	"region": "metro",
+	"estimatedCostDollars": 20,
+	"intensity": 1,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

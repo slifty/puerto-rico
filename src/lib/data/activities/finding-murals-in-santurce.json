@@ -1,0 +1,11 @@
+{
+	"name": "Finding Murals in Santurce",
+	"description": "Hunt for giant street art around Calle Cerra, then vote for your favorite.",
+	"url": "https://www.puertoricodaytrips.com/santurce-murals",
+	"region": "metro",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

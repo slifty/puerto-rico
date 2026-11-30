@@ -1,0 +1,11 @@
+{
+	"name": "Shopping for Local Crafts",
+	"description": "Find crafts made by local artists at Plaza Las Américas, a giant mall. This is a good choice for a rainy day.",
+	"url": "https://www.puertoricodaytrips.com/shopping-at-plaza-las-americas",
+	"region": "metro",
+	"estimatedCostDollars": 75,
+	"intensity": 2,
+	"type": "shopping",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

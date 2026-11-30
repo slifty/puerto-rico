@@ -1,0 +1,12 @@
+{
+	"name": "Splashing at Las Cascadas",
+	"description": "Try slides, a wave pool, and a lazy river in Aguadilla. Big slides are for people at least 48 inches tall. Check open days first.",
+	"url": "https://lascascadaswaterparks.com/",
+	"region": "west",
+	"estimatedCostDollars": 115,
+	"intensity": 3,
+	"type": "water",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"],
+	"season": "Spring and summer"
+}

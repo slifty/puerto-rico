@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Playa Puerto Nuevo",
+	"description": "Swim in a natural pool behind huge rocks in Vega Baja. There's a playground too!",
+	"url": "https://www.puertoricodaytrips.com/playa-puerto-nuevo",
+	"region": "north",
+	"estimatedCostDollars": 5,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

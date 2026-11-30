@@ -1,0 +1,11 @@
+{
+	"name": "Racing Go-Karts",
+	"description": "Race around a track in Luquillo. Drivers must be at least 54 inches tall, and passengers must be 3 or older.",
+	"url": "https://carabalirainforestpark.com/adventures/go-kart/",
+	"region": "east",
+	"estimatedCostDollars": 60,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

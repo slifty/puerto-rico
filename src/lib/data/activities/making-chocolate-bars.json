@@ -1,0 +1,11 @@
+{
+	"name": "Making Chocolate Bars",
+	"description": "Make your own chocolate bars in Caguas. Workshops are on Saturdays and can sell out. We need to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/montadero-chocolate",
+	"region": "metro",
+	"estimatedCostDollars": 200,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Visiting Casa Pueblo",
+	"description": "Meet people who protect nature in Adjuntas, and see their environmental projects. We should call first.",
+	"url": "https://www.puertoricodaytrips.com/casa-pueblo",
+	"region": "central-mountains",
+	"estimatedCostDollars": 10,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Playing at El Dorado Agropark",
+	"description": "Run around the playgrounds, meet farm animals, and look for murals at a big park in Dorado.",
+	"url": "https://www.puertoricodaytrips.com/el-dorado-agropark",
+	"region": "north",
+	"estimatedCostDollars": 3,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}
