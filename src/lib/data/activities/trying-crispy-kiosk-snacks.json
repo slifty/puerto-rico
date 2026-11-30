@@ -1,0 +1,11 @@
+{
+	"name": "Trying Crispy Kiosk Snacks",
+	"description": "Everyone picks a different fried snack to share, then we vote for the best one.",
+	"url": "https://www.puertoricodaytrips.com/kiosk-food",
+	"region": "anywhere",
+	"estimatedCostDollars": 40,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["afternoon", "evening"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Playing at Villa Campestre",
+	"description": "Pet animals, ride ponies, and try small rides in Guaynabo. It's best for younger kids. Usually open Friday to Sunday.",
+	"url": "https://www.puertoricodaytrips.com/villa-campestre",
+	"region": "metro",
+	"estimatedCostDollars": 100,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Shopping at the Route 66 Outlets",
+	"description": "Hunt for bargains at an indoor mall in Canóvanas. This is a good choice for a rainy day.",
+	"url": "https://www.puertoricodaytrips.com/route66-outlet-mall",
+	"region": "east",
+	"estimatedCostDollars": 100,
+	"intensity": 2,
+	"type": "shopping",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

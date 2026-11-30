@@ -1,0 +1,11 @@
+{
+	"name": "Playing at Yauco Urban Park",
+	"description": "Spend time at a beautiful park in Yauco. We can pay extra for things like the climbing wall or kayaks.",
+	"url": "https://www.puertoricodaytrips.com/yauco-urban-park",
+	"region": "west",
+	"estimatedCostDollars": 20,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

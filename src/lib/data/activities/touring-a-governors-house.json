@@ -1,0 +1,11 @@
+{
+	"name": "Touring a Governor's House",
+	"description": "See where Puerto Rico's first elected governor lived. Open Tuesday to Friday. We need to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/luis-munoz-marin-foundation",
+	"region": "metro",
+	"estimatedCostDollars": 25,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

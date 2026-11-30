@@ -1,0 +1,11 @@
+{
+	"name": "Driving the Arecibo Coast",
+	"description": "Drive along the ocean and stop for photos at the beaches. Only park on hard sand.",
+	"url": "https://www.puertoricodaytrips.com/arecibo-beaches",
+	"region": "north",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Hiking the Bisley Trail",
+	"description": "Hike through El Yunque to La Mina River. It takes at least three hours, so we need to bring water and snacks.",
+	"url": "https://www.puertoricodaytrips.com/bisley-trail",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 4,
+	"type": "nature",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

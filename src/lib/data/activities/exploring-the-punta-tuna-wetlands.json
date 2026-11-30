@@ -1,0 +1,11 @@
+{
+	"name": "Exploring the Punta Tuna Wetlands",
+	"description": "Follow trails through a nature reserve in Maunabo and look for birds.",
+	"url": "https://www.puertoricodaytrips.com/punta-tuna-reserve",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

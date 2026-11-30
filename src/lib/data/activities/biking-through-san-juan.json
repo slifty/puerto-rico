@@ -1,0 +1,11 @@
+{
+	"name": "Biking Through San Juan",
+	"description": "Rent bikes in Old San Juan. Helmets are included. We need to ask about rider limits and child seats. Closed Mondays.",
+	"url": "https://www.puertoricodaytrips.com/rent-the-bicycle",
+	"region": "metro",
+	"estimatedCostDollars": 150,
+	"intensity": 3,
+	"type": "entertainment",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

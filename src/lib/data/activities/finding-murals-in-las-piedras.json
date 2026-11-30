@@ -1,0 +1,11 @@
+{
+	"name": "Finding Murals in Las Piedras",
+	"description": "Explore a neighborhood painted in bright colors.",
+	"url": "https://www.puertoricodaytrips.com/las-piedras-pintalto",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

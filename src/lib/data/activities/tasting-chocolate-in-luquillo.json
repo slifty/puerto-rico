@@ -1,0 +1,11 @@
+{
+	"name": "Tasting Chocolate in Luquillo",
+	"description": "Tour a small cacao farm and try its chocolate. The ground can be muddy. We need to book ahead and ask about age limits.",
+	"url": "https://www.puertoricodaytrips.com/cacao-la-pruvite",
+	"region": "east",
+	"estimatedCostDollars": 75,
+	"intensity": 2,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

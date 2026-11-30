@@ -1,0 +1,10 @@
+{
+	"name": "Writing Postcards",
+	"description": "Choose postcards, then tell friends and family about our adventures.",
+	"region": "anywhere",
+	"estimatedCostDollars": 20,
+	"intensity": 1,
+	"type": "home",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

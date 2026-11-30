@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Playa La Jungla",
+	"description": "Swim at a small, calm beach in Guánica that feels hidden away.",
+	"url": "https://www.puertoricodaytrips.com/playa-la-jungla",
+	"region": "west",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Sliding Into a Natural Spring",
+	"description": "Find a clear spring with a slide in Vega Baja. The slide ends in deeper water, so it's only for strong swimmers.",
+	"url": "https://www.puertoricodaytrips.com/manantial-vega-baja",
+	"region": "north",
+	"estimatedCostDollars": 0,
+	"intensity": 3,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Seeing Lace Made by Hand",
+	"description": "Learn about mundillo, a special kind of lace, at a museum in Moca. Open on weekday mornings.",
+	"url": "https://www.puertoricodaytrips.com/moca-bobbin-lace",
+	"region": "west",
+	"estimatedCostDollars": 10,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning"]
+}

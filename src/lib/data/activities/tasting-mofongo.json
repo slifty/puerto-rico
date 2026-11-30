@@ -1,0 +1,10 @@
+{
+	"name": "Tasting Mofongo",
+	"description": "Try mofongo, a favorite dish made with mashed, fried plantains. Who can find the best one?",
+	"region": "anywhere",
+	"estimatedCostDollars": 110,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["afternoon", "evening"]
+}

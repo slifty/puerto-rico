@@ -1,0 +1,11 @@
+{
+	"name": "Finding a Pine Forest",
+	"description": "Find a tiny pine forest high in the mountains of Jayuya. The path is short but slippery.",
+	"url": "https://www.puertoricodaytrips.com/bosque-los-pinos",
+	"region": "central-mountains",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

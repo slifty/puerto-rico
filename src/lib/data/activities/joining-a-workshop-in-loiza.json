@@ -1,0 +1,11 @@
+{
+	"name": "Joining a Workshop in Loíza",
+	"description": "Learn about bomba, beekeeping, or tying turbans at a park with an ancient cave. We need to call ahead.",
+	"url": "https://www.puertoricodaytrips.com/loiza-cave",
+	"region": "east",
+	"estimatedCostDollars": 65,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

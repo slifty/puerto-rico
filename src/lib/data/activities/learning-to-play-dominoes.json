@@ -1,0 +1,10 @@
+{
+	"name": "Learning to Play Dominoes",
+	"description": "Learn a game that's popular in Puerto Rico, then hold a family tournament.",
+	"region": "anywhere",
+	"estimatedCostDollars": 15,
+	"intensity": 1,
+	"type": "home",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

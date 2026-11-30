@@ -1,0 +1,11 @@
+{
+	"name": "Taking Our Own Old San Juan Tour",
+	"description": "Take turns being the guide as we follow a walking tour through the old city.",
+	"url": "https://www.puertoricodaytrips.com/old-san-juan-walking-tour-1",
+	"region": "metro",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

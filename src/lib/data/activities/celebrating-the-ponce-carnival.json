@@ -1,0 +1,12 @@
+{
+	"name": "Celebrating the Ponce Carnival",
+	"description": "See floats, costumes, and lots of music. It can be crowded and loud. Dates change each year.",
+	"url": "https://www.puertoricodaytrips.com/ponce-carnival",
+	"region": "south",
+	"estimatedCostDollars": 40,
+	"intensity": 3,
+	"type": "culture",
+	"duration": "half-day",
+	"times": ["afternoon", "evening"],
+	"season": "The week before Lent"
+}

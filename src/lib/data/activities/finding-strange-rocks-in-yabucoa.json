@@ -1,0 +1,11 @@
+{
+	"name": "Finding Strange Rocks in Yabucoa",
+	"description": "Find one rock that looks like a sphinx, and another that's split in half. Getting to the split rock means crossing a field.",
+	"url": "https://www.puertoricodaytrips.com/yabucoa-beach-rock-formations",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

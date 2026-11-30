@@ -1,0 +1,11 @@
+{
+	"name": "Walking in Guajataca Forest",
+	"description": "Walk through a forest in Isabela. We need to check which trails are open first.",
+	"url": "https://www.puertoricodaytrips.com/guajataca-forest-trail",
+	"region": "west",
+	"estimatedCostDollars": 0,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

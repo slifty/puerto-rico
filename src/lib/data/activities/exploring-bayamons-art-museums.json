@@ -1,0 +1,11 @@
+{
+	"name": "Exploring Bayamón's Art Museums",
+	"description": "Find your favorite picture at two small, free museums. We can ask for a guided tour.",
+	"url": "https://www.puertoricodaytrips.com/bayamon-art-museums",
+	"region": "metro",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

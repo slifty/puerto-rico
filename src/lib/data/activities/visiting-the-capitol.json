@@ -1,0 +1,11 @@
+{
+	"name": "Visiting the Capitol",
+	"description": "Look around the building where Puerto Rico's laws are made. Open on weekdays. We need to book ahead for a tour.",
+	"url": "https://www.puertoricodaytrips.com/capital-district",
+	"region": "metro",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

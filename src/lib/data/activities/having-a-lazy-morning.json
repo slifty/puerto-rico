@@ -1,0 +1,10 @@
+{
+	"name": "Having a Lazy Morning",
+	"description": "Sleep in, stay in our pajamas, and don't make any plans.",
+	"region": "anywhere",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "home",
+	"duration": "quarter-day",
+	"times": ["morning"]
+}

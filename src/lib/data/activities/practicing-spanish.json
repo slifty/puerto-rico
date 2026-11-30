@@ -1,0 +1,10 @@
+{
+	"name": "Practicing Spanish",
+	"description": "Learn some new words, then use them to order food or say hello.",
+	"region": "anywhere",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

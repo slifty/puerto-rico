@@ -1,0 +1,11 @@
+{
+	"name": "Walking to a Canyon View",
+	"description": "Take an easy walk to see San Cristóbal Canyon from above in Barranquitas. Wear sturdy shoes.",
+	"url": "https://www.puertoricodaytrips.com/vereda-sune",
+	"region": "central-mountains",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}
