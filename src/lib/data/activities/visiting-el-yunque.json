@@ -1,0 +1,11 @@
+{
+	"name": "Visiting El Yunque",
+	"description": "Explore the only tropical rainforest in the U.S. National Forest System.",
+	"url": "https://www.fs.usda.gov/r08/elyunque",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "half-day",
+	"time": "morning"
+}

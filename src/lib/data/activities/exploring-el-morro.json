@@ -1,0 +1,11 @@
+{
+	"name": "Exploring El Morro",
+	"description": "Explore a huge old fort that guarded San Juan from attacks by sea.",
+	"url": "https://www.nps.gov/saju/",
+	"region": "metro",
+	"estimatedCostDollars": 20,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "quarter-day",
+	"time": "morning"
+}

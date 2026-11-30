@@ -50,11 +50,32 @@ subpath imports. Modules inside `src/lib` import each other relatively.
 src/
 ├── app.css            # Global styles
 ├── app.html
-└── routes/
-    ├── +layout.ts     # Prerender everything
-    ├── +layout.svelte # Loads app.css
-    └── +page.svelte   # Home page
+├── routes/
+│   ├── +layout.ts     # Prerender everything
+│   ├── +layout.svelte # Loads app.css
+│   └── +page.svelte   # Shows every activity as a card
+└── lib/
+    ├── components/    # Svelte components
+    ├── cost.ts        # Turns an estimated cost into a cost level
+    ├── data/          # One JSON file per activity, loaded and validated
+    ├── format.ts      # Turns data values into display text and symbols
+    └── schemas/       # Zod schemas and their inferred types
 ```
+
+## Data
+
+Activities are JSON files in `src/lib/data/activities/`, validated by the
+schemas at build time. [docs/SCHEMAS.md](docs/SCHEMAS.md) explains what each
+schema is for. Keep it current when a schema is added, removed, or changed.
+
+- **File names are ids.** An activity's id is its file name without `.json`.
+- **Types come from schemas.** Infer them with `z.infer`; never write them
+  separately.
+- **Schemas are strict.** Unknown fields are errors.
+- **Fixed vocabularies live in code** as `z.enum` schemas, not data files.
+- **Data holds values, not symbols.** `format.ts` turns them into display text
+  and symbols. Cost levels come from `estimatedCostDollars` and are never
+  stored.
 
 ## After Making Changes
 
