@@ -3,7 +3,7 @@ import type { Region } from "./schemas/region.ts";
 
 export type MappedRegion = Exclude<Region, "anywhere">;
 
-const isMapped = (region: Region): region is MappedRegion =>
+export const isMapped = (region: Region): region is MappedRegion =>
 	region !== "anywhere";
 
 export const MAPPED_REGIONS: readonly MappedRegion[] =
@@ -15,6 +15,19 @@ export const EXTRA_CLICK_AREAS: Readonly<
 	Partial<Record<MappedRegion, string>>
 > = {
 	"vieques-and-culebra": "M332 32L400 32L400 96L332 96Z",
+};
+
+const COORDINATES = /(?<x>[\d.]+) (?<y>[\d.]+)/gv;
+
+export const regionViewBox = (region: MappedRegion): string => {
+	const points = [...REGION_PATHS[region].matchAll(COORDINATES)];
+	const xs = points.map(({ groups }) => Number(groups?.x));
+	const ys = points.map(({ groups }) => Number(groups?.y));
+	const left = Math.min(...xs);
+	const top = Math.min(...ys);
+	const width = Math.max(...xs) - left;
+	const height = Math.max(...ys) - top;
+	return [left, top, width, height].join(" ");
 };
 
 export const REGION_PATHS: Readonly<Record<MappedRegion, string>> = {

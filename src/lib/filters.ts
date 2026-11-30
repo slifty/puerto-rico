@@ -11,6 +11,8 @@ export interface Filters {
 	readonly intensity: Intensity | undefined;
 }
 
+export type FilterKey = keyof Filters;
+
 export const NO_FILTERS: Filters = {
 	region: undefined,
 	type: undefined,
@@ -27,7 +29,7 @@ export const isFocused = <T>(focus: T | undefined, value: T): boolean =>
 export const isFilteredOut = <T>(focus: T | undefined, value: T): boolean =>
 	focus !== undefined && focus !== value;
 
-export const toggleFilter = <K extends keyof Filters>(
+export const toggleFilter = <K extends FilterKey>(
 	filters: Filters,
 	key: K,
 	value: NonNullable<Filters[K]>,

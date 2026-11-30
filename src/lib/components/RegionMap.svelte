@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { isFilteredOut, isFocused } from "../filters.ts";
-	import { formatLabel } from "../format.ts";
+	import { ANYWHERE_SYMBOL, formatLabel } from "../format.ts";
 	import { REGION_COLORS } from "../region-colors.ts";
 	import {
 		EXTRA_CLICK_AREAS,
@@ -45,13 +45,16 @@
 	<button
 		type="button"
 		class:dimmed={isFilteredOut(selected, "anywhere")}
+		class:selected={isFocused(selected, "anywhere")}
+		aria-label={formatLabel("anywhere")}
 		aria-pressed={isFocused(selected, "anywhere")}
-		style:background={REGION_COLORS.anywhere.background}
+		title={formatLabel("anywhere")}
+		style:--anywhere-background={REGION_COLORS.anywhere.background}
 		onclick={() => {
 			onselect("anywhere");
 		}}
 	>
-		{formatLabel("anywhere")}
+		{ANYWHERE_SYMBOL}
 	</button>
 </div>
 
@@ -80,12 +83,27 @@
 	}
 
 	button {
-		min-height: 2rem;
-		padding: 0 0.8rem;
-		border-radius: 1in;
-		color: var(--ink);
-		font-size: 0.8rem;
-		transition: opacity 0.15s;
+		flex: none;
+		width: 2.75rem;
+		height: 2.75rem;
+		padding: 0;
+		border-radius: 50%;
+		background: var(--anywhere-background);
+		font-size: 1.5rem;
+		line-height: 1;
+		transition:
+			opacity 0.15s,
+			background 0.15s,
+			box-shadow 0.15s;
+	}
+
+	.selected {
+		background: var(--selected);
+		box-shadow: 0 0 0 4px var(--paper);
+	}
+
+	.selected:focus-visible {
+		outline-offset: 6px;
 	}
 
 	.dimmed {
