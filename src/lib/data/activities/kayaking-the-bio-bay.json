@@ -1,0 +1,10 @@
+{
+	"name": "Kayaking the Bio Bay",
+	"description": "Paddle through Laguna Grande after dark and look for water that glows when it moves.",
+	"region": "east",
+	"estimatedCostDollars": 425,
+	"intensity": 3,
+	"type": "water",
+	"duration": "quarter-day",
+	"time": "evening"
+}
