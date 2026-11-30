@@ -1,0 +1,11 @@
+{
+	"name": "Exploring Castillo San Cristóbal",
+	"description": "Climb through the levels of a giant fort and look out over the sea. An El Morro ticket works here too, if we visit both within 24 hours.",
+	"url": "https://www.nps.gov/saju/",
+	"region": "metro",
+	"estimatedCostDollars": 20,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

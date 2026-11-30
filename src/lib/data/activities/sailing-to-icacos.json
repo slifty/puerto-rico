@@ -1,0 +1,10 @@
+{
+	"name": "Sailing to Icacos",
+	"description": "Sail from Fajardo on a catamaran to swim, snorkel, and play on a small island's beach.",
+	"region": "east",
+	"estimatedCostDollars": 925,
+	"intensity": 3,
+	"type": "water",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

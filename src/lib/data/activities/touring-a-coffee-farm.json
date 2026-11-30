@@ -1,0 +1,11 @@
+{
+	"name": "Touring a Coffee Farm",
+	"description": "See how coffee is grown and made at Hacienda Tres Ángeles in Adjuntas. We need to book ahead.",
+	"url": "https://www.discoverpuertorico.com/profile/hacienda-tres-angeles",
+	"region": "central-mountains",
+	"estimatedCostDollars": 55,
+	"intensity": 2,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

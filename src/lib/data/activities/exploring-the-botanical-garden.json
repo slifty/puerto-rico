@@ -1,0 +1,11 @@
+{
+	"name": "Exploring the Botanical Garden",
+	"description": "Follow the forest paths through the university's garden in Río Piedras.",
+	"url": "https://www.puertoricodaytrips.com/jardin-botanico",
+	"region": "metro",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

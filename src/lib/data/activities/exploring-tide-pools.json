@@ -1,0 +1,11 @@
+{
+	"name": "Exploring Tide Pools",
+	"description": "Look for sea creatures in the small tide pools near Steps Beach in Rincón. We can only go when the waves are calm.",
+	"url": "https://www.discoverpuertorico.com/article/things-to-do-rincon",
+	"region": "west",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Snacking in Piñones",
+	"description": "Try alcapurrias, bacalaítos, and other crispy snacks from the beachside kiosks.",
+	"url": "https://www.puertoricodaytrips.com/pinones",
+	"region": "metro",
+	"estimatedCostDollars": 60,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["afternoon", "evening"]
+}

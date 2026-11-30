@@ -1,0 +1,11 @@
+{
+	"name": "Biking in Piñones",
+	"description": "Rent bikes in Piñones and ride on paved areas. The wooden boardwalk is damaged, so we should check conditions first.",
+	"url": "https://puertoricodaytrips.com/pinones-copi-bike",
+	"region": "metro",
+	"estimatedCostDollars": 80,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

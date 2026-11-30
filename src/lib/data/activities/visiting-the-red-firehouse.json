@@ -1,0 +1,11 @@
+{
+	"name": "Visiting the Red Firehouse",
+	"description": "See Parque de Bombas, a red and black striped firehouse in Ponce's main square.",
+	"url": "https://www.discoverpuertorico.com/article/things-to-do-ponce",
+	"region": "south",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

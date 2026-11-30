@@ -1,0 +1,11 @@
+{
+	"name": "Hiking to a River Pool",
+	"description": "Hike El Yunque's easy Angelito Trail and swim in a natural river pool.",
+	"url": "https://www.fs.usda.gov/r08/elyunque",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

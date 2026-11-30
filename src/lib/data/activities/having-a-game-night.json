@@ -1,0 +1,10 @@
+{
+	"name": "Having a Game Night",
+	"description": "Stay in, make some snacks, and play our favorite games.",
+	"region": "anywhere",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "home",
+	"duration": "quarter-day",
+	"times": ["evening"]
+}

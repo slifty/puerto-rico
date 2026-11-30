@@ -3,7 +3,7 @@ import { activityTypeSchema } from "./activity-type.ts";
 import { durationSchema } from "./duration.ts";
 import { intensitySchema } from "./intensity.ts";
 import { regionSchema } from "./region.ts";
-import { timeSchema } from "./time.ts";
+import { timesSchema } from "./time.ts";
 
 export const activitySchema = z.strictObject({
 	name: z.string().min(1),
@@ -14,7 +14,7 @@ export const activitySchema = z.strictObject({
 	intensity: intensitySchema,
 	type: activityTypeSchema,
 	duration: durationSchema,
-	time: timeSchema,
+	times: timesSchema,
 });
 
 export type Activity = z.infer<typeof activitySchema>;

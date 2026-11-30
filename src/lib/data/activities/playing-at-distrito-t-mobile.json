@@ -1,0 +1,11 @@
+{
+	"name": "Playing at Distrito T-Mobile",
+	"description": "See the lights and play arcade games at San Juan's big entertainment center.",
+	"url": "https://distritot-mobile.com/",
+	"region": "metro",
+	"estimatedCostDollars": 100,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["afternoon", "evening"]
+}

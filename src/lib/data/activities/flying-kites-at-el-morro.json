@@ -1,0 +1,11 @@
+{
+	"name": "Flying Kites at El Morro",
+	"description": "Buy a kite, called a chiringa, and fly it on the huge lawn in front of the fort.",
+	"url": "https://puertoricodaytrips.com/kids-in-old-san-juan",
+	"region": "metro",
+	"estimatedCostDollars": 15,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

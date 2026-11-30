@@ -1,0 +1,11 @@
+{
+	"name": "Eating Chocolate for a Meal",
+	"description": "Eat at Chocobar Cortés, a restaurant in Old San Juan that loves putting chocolate in its food.",
+	"url": "https://www.discoverpuertorico.com/article/puerto-ricos-chocolate-tours-sweet-culinary-experience",
+	"region": "metro",
+	"estimatedCostDollars": 100,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

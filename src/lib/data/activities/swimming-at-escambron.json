@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Escambrón",
+	"description": "Splash in the calm, shallow water at a city beach protected by rocks.",
+	"url": "https://www.discoverpuertorico.com/article/best-beaches-families",
+	"region": "metro",
+	"estimatedCostDollars": 10,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

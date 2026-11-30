@@ -1,10 +1,10 @@
 {
 	"name": "Kayaking the Bio Bay",
-	"description": "Paddle through Laguna Grande after dark and look for water that glows when it moves.",
+	"description": "Paddle through Laguna Grande after dark and look for water that glows when it moves. Most tours have a minimum age of 6 or 7.",
 	"region": "east",
-	"estimatedCostDollars": 425,
+	"estimatedCostDollars": 255,
 	"intensity": 3,
 	"type": "water",
 	"duration": "quarter-day",
-	"time": "evening"
+	"times": ["evening"]
 }

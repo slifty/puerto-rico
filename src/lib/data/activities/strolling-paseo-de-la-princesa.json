@@ -1,0 +1,11 @@
+{
+	"name": "Strolling Paseo de la Princesa",
+	"description": "Walk along Old San Juan's waterfront path and stop at the playground.",
+	"url": "https://puertoricodaytrips.com/kids-in-old-san-juan",
+	"region": "metro",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["afternoon", "evening"]
+}

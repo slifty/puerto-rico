@@ -1,0 +1,10 @@
+{
+	"name": "Eating Breakfast at a Bakery",
+	"description": "Visit a panadería and choose pastries for breakfast. Try a sweet, fluffy mallorca!",
+	"region": "anywhere",
+	"estimatedCostDollars": 40,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning"]
+}

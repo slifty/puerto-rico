@@ -1,0 +1,10 @@
+{
+	"name": "Eating at the Luquillo Kiosks",
+	"description": "Choose dinner or a snack from a long row of food stands near the beach.",
+	"region": "east",
+	"estimatedCostDollars": 90,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["afternoon", "evening"]
+}
