@@ -13,7 +13,7 @@ name, without `.json`, is the activity's id.
 - `url`: Where can we read more online, if anywhere? It isn't shown on the card.
 - `region`: Where on the map is it? A [region](#region).
 - `estimatedCostDollars`: About how much will it cost for all of us together, in whole dollars? The card shows its [cost level](#cost-level) instead of the amount.
-- `intensity`: How much energy does it take? A whole number from 1 (lowest) to 4 (highest), shown as `⚡︎` to `⚡︎⚡︎⚡︎⚡︎`.
+- `intensity`: How much energy does it take? A whole number from 1 (lowest) to 4 (highest), shown next to "Energy" as `⚡︎` to `⚡︎⚡︎⚡︎⚡︎`.
 - `type`: What kind of activity is it? One [activity type](#activity-type).
 - `duration`: How much of a day does it use? A [duration](#duration).
 - `times`: When in the day could we do it? One or more [times](#time).
@@ -24,6 +24,9 @@ Discover Puerto Rico's six tourism regions: `metro` (including San Juan),
 `north`, `south`, `east`, `west`, and `central-mountains`. We also have
 `vieques-and-culebra`, because getting there takes a ferry or flight,
 and `anywhere` for things we can do wherever we are.
+
+Each region has its own [card color](../src/lib/region-colors.ts), with a bolder
+version behind its name.
 
 ## [Cost Level](../src/lib/cost.ts)
 
@@ -50,10 +53,11 @@ Worked out from `estimatedCostDollars`, never stored.
 
 ## [Duration](../src/lib/schemas/duration.ts)
 
-How much of a day to set aside: `quarter-day`, `half-day`, or `full-day`.
+How much of a day to set aside: `quarter-day`, `half-day`, or `full-day`. The
+card shows a circle that is a quarter, half, or completely filled.
 
 ## [Time](../src/lib/schemas/time.ts)
 
 When in the day we could do it: `morning`, `afternoon`, or `evening`. List every
-time that works. The card shows `morning` and `afternoon` together as "Daytime",
-and all three as "Any Time".
+time that works. The card shows a bar with a section for each time, and fills in
+the ones that work.

@@ -59,6 +59,7 @@ src/
     ├── cost.ts        # Turns an estimated cost into a cost level
     ├── data/          # One JSON file per activity, loaded and validated
     ├── format.ts      # Turns data values into display text and symbols
+    ├── region-colors.ts # Each region's card and tag colors
     └── schemas/       # Zod schemas and their inferred types
 ```
 
