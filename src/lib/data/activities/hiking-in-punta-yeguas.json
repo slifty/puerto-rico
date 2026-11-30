@@ -1,0 +1,11 @@
+{
+	"name": "Hiking in Punta Yeguas",
+	"description": "Walk along the coast at a nature reserve in Yabucoa. It's hot, so we need to go early and bring lots of water.",
+	"url": "https://www.puertoricodaytrips.com/reserve-mendoza",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 4,
+	"type": "nature",
+	"duration": "half-day",
+	"times": ["morning"]
+}

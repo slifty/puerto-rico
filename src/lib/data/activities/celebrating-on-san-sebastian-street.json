@@ -1,0 +1,12 @@
+{
+	"name": "Celebrating on San Sebastián Street",
+	"description": "Enjoy music, parades, food, and crafts in Old San Juan. It can be very crowded and loud. Dates change each year.",
+	"url": "https://www.puertoricodaytrips.com/san-sebastian-street-festival",
+	"region": "metro",
+	"estimatedCostDollars": 100,
+	"intensity": 3,
+	"type": "culture",
+	"duration": "half-day",
+	"times": ["afternoon", "evening"],
+	"season": "January"
+}

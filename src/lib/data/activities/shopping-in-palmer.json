@@ -1,0 +1,11 @@
+{
+	"name": "Shopping in Palmer",
+	"description": "Explore small shops in a village on the way to El Yunque.",
+	"url": "https://www.puertoricodaytrips.com/palmer-portal-del-yunque",
+	"region": "east",
+	"estimatedCostDollars": 60,
+	"intensity": 1,
+	"type": "shopping",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

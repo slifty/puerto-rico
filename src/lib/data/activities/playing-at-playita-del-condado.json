@@ -1,0 +1,11 @@
+{
+	"name": "Playing at Playita del Condado",
+	"description": "Play at a small beach in San Juan's Condado neighborhood. We need to check the water first.",
+	"url": "https://www.puertoricodaytrips.com/condado-beach",
+	"region": "metro",
+	"estimatedCostDollars": 10,
+	"intensity": 2,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

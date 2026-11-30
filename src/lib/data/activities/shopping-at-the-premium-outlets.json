@@ -1,0 +1,11 @@
+{
+	"name": "Shopping at the Premium Outlets",
+	"description": "Look for deals at a big outlet mall in Barceloneta.",
+	"url": "https://www.puertoricodaytrips.com/shopping-pr-premium-outlets",
+	"region": "north",
+	"estimatedCostDollars": 100,
+	"intensity": 2,
+	"type": "shopping",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

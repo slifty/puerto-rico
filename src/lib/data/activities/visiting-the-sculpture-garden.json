@@ -1,0 +1,11 @@
+{
+	"name": "Visiting the Sculpture Garden",
+	"description": "Find the koi pond and choose your favorite sculpture. The art museum's garden is free.",
+	"url": "https://www.puertoricodaytrips.com/san-juan-art-museums",
+	"region": "metro",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

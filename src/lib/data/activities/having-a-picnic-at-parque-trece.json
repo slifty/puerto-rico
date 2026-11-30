@@ -1,0 +1,11 @@
+{
+	"name": "Having a Picnic at Parque Trece",
+	"description": "Play by a river in Vega Baja. There's a butterfly house too, but it often isn't open.",
+	"url": "https://www.puertoricodaytrips.com/parque-trece",
+	"region": "north",
+	"estimatedCostDollars": 25,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

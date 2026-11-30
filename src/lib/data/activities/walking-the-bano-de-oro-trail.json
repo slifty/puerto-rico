@@ -1,0 +1,11 @@
+{
+	"name": "Walking the Baño de Oro Trail",
+	"description": "Walk by a rainforest river and see an old swimming pool in El Yunque. The path can be slippery.",
+	"url": "https://www.puertoricodaytrips.com/hike-bano-de-oro-trail",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Finding Hidden Geocaches",
+	"description": "Use a phone to find small hidden treasures. If we take something, we leave something too.",
+	"url": "https://www.puertoricodaytrips.com/geocaching-puerto-rico",
+	"region": "anywhere",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

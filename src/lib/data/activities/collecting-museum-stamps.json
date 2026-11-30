@@ -1,0 +1,11 @@
+{
+	"name": "Collecting Museum Stamps",
+	"description": "Pick up a kids' passport and get it stamped at free museums in Caguas. Open Tuesday to Saturday. Closed at lunchtime.",
+	"url": "https://www.puertoricodaytrips.com/caguas-ruta-corazon-criollo",
+	"region": "metro",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

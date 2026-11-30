@@ -1,0 +1,11 @@
+{
+	"name": "Taking a Food Tour",
+	"description": "Try lots of local food on a three-hour walk through Old San Juan. We need to book ahead and ask about kids' tickets.",
+	"url": "https://www.puertoricodaytrips.com/flavors-san-juan",
+	"region": "metro",
+	"estimatedCostDollars": 500,
+	"intensity": 2,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

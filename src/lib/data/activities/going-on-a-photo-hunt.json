@@ -1,0 +1,10 @@
+{
+	"name": "Going on a Photo Hunt",
+	"description": "Make a list of things to find, then race to take a picture of each one.",
+	"region": "anywhere",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

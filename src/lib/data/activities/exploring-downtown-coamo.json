@@ -1,0 +1,11 @@
+{
+	"name": "Exploring Downtown Coamo",
+	"description": "Walk around one of Puerto Rico's oldest towns and look for clues to its history.",
+	"url": "https://www.puertoricodaytrips.com/coamo-1",
+	"region": "south",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

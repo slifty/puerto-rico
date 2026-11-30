@@ -1,0 +1,11 @@
+{
+	"name": "Touring a Cave in Las Piedras",
+	"description": "See Taíno carvings on a free cave tour. There's some climbing, and the rocks can be slippery. We need to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/las-piedras-cueva-del-indio",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 3,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

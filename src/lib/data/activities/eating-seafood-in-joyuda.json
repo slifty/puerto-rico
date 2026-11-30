@@ -1,0 +1,11 @@
+{
+	"name": "Eating Seafood in Joyuda",
+	"description": "Choose a seafood restaurant in Cabo Rojo and try something new. Fewer places are open on weekdays.",
+	"url": "https://www.puertoricodaytrips.com/joyuda-seafood",
+	"region": "west",
+	"estimatedCostDollars": 125,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["afternoon", "evening"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Touring a Grape Farm",
+	"description": "See how grapes grow on a mountain farm in Utuado, then order a pizza. We need to book ahead and ask about kids' tickets.",
+	"url": "https://www.puertoricodaytrips.com/finca-vista-bella",
+	"region": "central-mountains",
+	"estimatedCostDollars": 150,
+	"intensity": 2,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

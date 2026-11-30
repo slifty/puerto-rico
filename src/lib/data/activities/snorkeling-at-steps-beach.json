@@ -1,0 +1,12 @@
+{
+	"name": "Snorkeling at Steps Beach",
+	"description": "Look for fish and coral in Rincón. It's usually only safe in summer, and only when the water is calm.",
+	"url": "https://www.puertoricodaytrips.com/snorkel-steps-beach",
+	"region": "west",
+	"estimatedCostDollars": 25,
+	"intensity": 4,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"],
+	"season": "Summer"
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Paddleboarding at Condado Lagoon",
+	"description": "Try to balance on a paddleboard! We need to ask about age limits.",
+	"url": "https://www.puertoricodaytrips.com/stand-up-paddle",
+	"region": "metro",
+	"estimatedCostDollars": 125,
+	"intensity": 4,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

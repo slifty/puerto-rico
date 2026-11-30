@@ -1,0 +1,11 @@
+{
+	"name": "Eating Empanadillas in Camuy",
+	"description": "Try a seafood empanadilla near a beach with an unusual rock.",
+	"url": "https://www.puertoricodaytrips.com/penon-amador-beach",
+	"region": "north",
+	"estimatedCostDollars": 25,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

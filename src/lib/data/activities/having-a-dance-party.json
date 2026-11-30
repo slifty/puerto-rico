@@ -1,0 +1,10 @@
+{
+	"name": "Having a Dance Party",
+	"description": "Turn on some salsa and teach each other your best moves.",
+	"region": "anywhere",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "home",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

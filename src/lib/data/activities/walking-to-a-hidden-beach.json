@@ -1,0 +1,11 @@
+{
+	"name": "Walking to a Hidden Beach",
+	"description": "Follow a trail to a hidden beach in Manatí. It isn't safe to swim there. Wear closed shoes.",
+	"url": "https://www.puertoricodaytrips.com/los-tubos-mtb",
+	"region": "north",
+	"estimatedCostDollars": 0,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

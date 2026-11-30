@@ -1,0 +1,11 @@
+{
+	"name": "Looking for Lions in Ponce",
+	"description": "Ponce is called the City of Lions! See how many lions we can find around its main square.",
+	"url": "https://www.puertoricodaytrips.com/ponce-plaza",
+	"region": "south",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

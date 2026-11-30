@@ -1,0 +1,11 @@
+{
+	"name": "Exploring Cayo Luis Peña",
+	"description": "Take the ferry to Culebra, then a water taxi to a quiet island. There are no bathrooms. Wear shoes, and leave the shells there.",
+	"url": "https://www.puertoricodaytrips.com/cayo-luis-pena",
+	"region": "vieques-and-culebra",
+	"estimatedCostDollars": 290,
+	"intensity": 4,
+	"type": "nature",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

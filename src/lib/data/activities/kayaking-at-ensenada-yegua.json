@@ -1,0 +1,11 @@
+{
+	"name": "Kayaking at Ensenada Yegua",
+	"description": "Rent kayaks or paddleboards at a calm Fajardo beach protected by a reef. It closes when conditions aren't good.",
+	"url": "https://www.puertoricodaytrips.com/playa-ensenada-yegua",
+	"region": "east",
+	"estimatedCostDollars": 100,
+	"intensity": 3,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

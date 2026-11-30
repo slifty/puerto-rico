@@ -1,0 +1,11 @@
+{
+	"name": "Visiting a Storybook Church",
+	"description": "Visit a tiny church and its gardens in Cabo Rojo. Opening hours change from day to day, so we need to check.",
+	"url": "https://www.puertoricodaytrips.com/santuario-schoenstatt",
+	"region": "west",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

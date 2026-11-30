@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Charco Azul",
+	"description": "Visit a natural swimming hole in Patillas. There are no working bathrooms. We can't swim during or soon after rain.",
+	"url": "https://www.puertoricodaytrips.com/charco-azul-carite-forest",
+	"region": "south",
+	"estimatedCostDollars": 0,
+	"intensity": 3,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

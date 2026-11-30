@@ -1,0 +1,10 @@
+{
+	"name": "Watching the Sunrise",
+	"description": "Wake up early and watch the sky change color.",
+	"region": "anywhere",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning"]
+}

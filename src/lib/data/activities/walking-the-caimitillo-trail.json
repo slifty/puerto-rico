@@ -1,0 +1,11 @@
+{
+	"name": "Walking the Caimitillo Trail",
+	"description": "Take a short, paved walk through El Yunque. The path is bumpy, so watch your step.",
+	"url": "https://www.puertoricodaytrips.com/caimitillo-trail",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

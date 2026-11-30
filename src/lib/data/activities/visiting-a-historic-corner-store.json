@@ -1,0 +1,11 @@
+{
+	"name": "Visiting a Historic Corner Store",
+	"description": "Buy a snack at a store that opened in Camuy in 1882. Open Thursday to Sunday afternoons.",
+	"url": "https://www.puertoricodaytrips.com/colmado-soller",
+	"region": "north",
+	"estimatedCostDollars": 15,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["afternoon"]
+}

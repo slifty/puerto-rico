@@ -1,0 +1,11 @@
+{
+	"name": "Meeting Goats in Juncos",
+	"description": "Meet goats, then taste cheese and gelato at a farm. Tours run Thursday to Saturday. We need to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/hacienda-dos-aromas",
+	"region": "east",
+	"estimatedCostDollars": 100,
+	"intensity": 1,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

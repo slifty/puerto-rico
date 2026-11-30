@@ -1,0 +1,11 @@
+{
+	"name": "Kayaking Around the Mangroves",
+	"description": "Paddle around small mangrove islands in La Parguera. We need to ask about age limits.",
+	"url": "https://www.puertoricodaytrips.com/parguera-kayaking",
+	"region": "west",
+	"estimatedCostDollars": 200,
+	"intensity": 4,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

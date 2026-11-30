@@ -1,0 +1,11 @@
+{
+	"name": "Making Tembleque",
+	"description": "Make a wobbly coconut pudding, then see whose wobbles the most.",
+	"url": "https://www.puertoricodaytrips.com/tembleque",
+	"region": "anywhere",
+	"estimatedCostDollars": 20,
+	"intensity": 1,
+	"type": "home",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

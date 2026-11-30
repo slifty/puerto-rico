@@ -1,0 +1,11 @@
+{
+	"name": "Finding Murals in Arecibo",
+	"description": "Explore streets near the town square and hunt for murals.",
+	"url": "https://www.puertoricodaytrips.com/arecibo-urban-art",
+	"region": "north",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}
