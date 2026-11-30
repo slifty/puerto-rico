@@ -5,10 +5,12 @@ import { intensitySchema } from "./intensity.ts";
 import { regionSchema } from "./region.ts";
 import { timesSchema } from "./time.ts";
 
+const webUrlSchema = z.url({ protocol: /^https?$/v });
+
 export const activitySchema = z.strictObject({
 	name: z.string().min(1),
 	description: z.string().min(1),
-	url: z.url().optional(),
+	url: webUrlSchema.optional(),
 	region: regionSchema,
 	estimatedCostDollars: z.int().nonnegative(),
 	intensity: intensitySchema,

@@ -10,7 +10,7 @@ name, without `.json`, is the activity's id.
 
 - `name`: What do we call it?
 - `description`: What would we actually be doing?
-- `url`: Where can we read more online, if anywhere? It isn't shown on the card.
+- `url`: Where can we read more online, if anywhere? It must start with `http://` or `https://`. Clicking anywhere on the card opens the page in a new window.
 - `region`: Where on the map is it? A [region](#region).
 - `estimatedCostDollars`: About how much will it cost for all of us together, in whole dollars? The card shows its [cost level](#cost-level) instead of the amount.
 - `intensity`: How much energy does it take? A whole number from 1 (lowest) to 4 (highest), shown next to "Energy" as `⚡︎` to `⚡︎⚡︎⚡︎⚡︎`.

@@ -46,6 +46,8 @@ describe("activitySchema", () => {
 		["an empty description", { description: "" }],
 		["an unknown region", { region: "TEST-region" }],
 		["an invalid URL", { url: "TEST-url" }],
+		["a URL with its own content", { url: "data:text/html,TEST" }],
+		["a URL that isn't a web page", { url: "mailto:test@example.com" }],
 		["a negative cost", { estimatedCostDollars: -1 }],
 		["a cost with cents", { estimatedCostDollars: 9.99 }],
 		["a cost level", { cost: 1 }],

@@ -9,6 +9,7 @@
 		formatTypeSymbol,
 	} from "../format.ts";
 	import { REGION_COLORS } from "../region-colors.ts";
+	import CardLink from "./CardLink.svelte";
 	import DurationCircle from "./DurationCircle.svelte";
 	import TimeBar from "./TimeBar.svelte";
 	import type { Activity } from "../schemas/activity.ts";
@@ -63,11 +64,17 @@
 		</div>
 		<TimeBar times={activity.times} />
 	</footer>
+
+	{#if activity.url !== undefined}
+		<CardLink url={activity.url} name={activity.name} />
+	{/if}
 </article>
 
 <style>
 	article {
 		--border-width: 1px;
+		--card-radius: 0.125in;
+		position: relative;
 		box-sizing: border-box;
 		display: flex;
 		flex-direction: column;
@@ -75,7 +82,7 @@
 		min-height: 3.5in;
 		padding: 0 0.15in 0.15in;
 		border: var(--border-width) solid var(--region-tag);
-		border-radius: 0.125in;
+		border-radius: var(--card-radius);
 		background: var(--region-background);
 		box-shadow:
 			0 1px 1px rgb(0 0 0 / 35%),
