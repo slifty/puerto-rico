@@ -1,20 +1,35 @@
 import { describe, expect, it } from "vitest";
 import {
-	formatCost,
+	describeCostLevel,
+	describeIntensity,
+	formatCostLevel,
 	formatIntensity,
 	formatLabel,
 	formatTimes,
 	formatTypeSymbol,
 } from "../format.ts";
 
-describe("formatCost", () => {
+describe("formatCostLevel", () => {
 	it("says when something is free", () => {
-		expect(formatCost(0)).toBe("Free");
+		expect(formatCostLevel(0)).toBe("Free");
 	});
 
 	it("shows one dollar sign per level", () => {
-		expect(formatCost(50)).toBe("$");
-		expect(formatCost(301)).toBe("$$$$$");
+		expect(formatCostLevel(1)).toBe("$");
+		expect(formatCostLevel(5)).toBe("$$$$$");
+	});
+});
+
+describe("describeCostLevel", () => {
+	it("describes a level in words", () => {
+		expect(describeCostLevel(0)).toBe("Free");
+		expect(describeCostLevel(2)).toBe("2 out of 5");
+	});
+});
+
+describe("describeIntensity", () => {
+	it("describes a level in words", () => {
+		expect(describeIntensity(3)).toBe("3 out of 4");
 	});
 });
 

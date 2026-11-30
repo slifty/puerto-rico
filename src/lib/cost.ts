@@ -12,7 +12,14 @@ const LEVEL_LIMITS_DOLLARS: readonly number[] = [
 	LEVEL_4_MAX_DOLLARS,
 ];
 
+export const FREE_LEVEL = 0;
+
 export const { length: MAX_COST_LEVEL } = LEVEL_LIMITS_DOLLARS;
+
+export const COST_LEVELS: readonly number[] = [
+	FREE_LEVEL,
+	...LEVEL_LIMITS_DOLLARS.map((_, index) => index + 1),
+];
 
 export const costLevel = (dollars: number): number =>
 	LEVEL_LIMITS_DOLLARS.filter((limit) => dollars > limit).length;

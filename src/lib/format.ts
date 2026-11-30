@@ -1,4 +1,5 @@
-import { costLevel } from "./cost.ts";
+import { FREE_LEVEL, MAX_COST_LEVEL } from "./cost.ts";
+import { MAX_INTENSITY } from "./schemas/intensity.ts";
 import { timeSchema } from "./schemas/time.ts";
 import type { ActivityType } from "./schemas/activity-type.ts";
 import type { Intensity } from "./schemas/intensity.ts";
@@ -18,8 +19,16 @@ const TYPE_SYMBOLS: Readonly<Record<ActivityType, string>> = {
 	shopping: "🎁",
 };
 
-export const formatCost = (dollars: number): string =>
-	dollars === 0 ? FREE_LABEL : COST_SYMBOL.repeat(costLevel(dollars));
+export const formatCostLevel = (level: number): string =>
+	level === FREE_LEVEL ? FREE_LABEL : COST_SYMBOL.repeat(level);
+
+export const describeCostLevel = (level: number): string =>
+	level === FREE_LEVEL
+		? FREE_LABEL
+		: `${String(level)} out of ${String(MAX_COST_LEVEL)}`;
+
+export const describeIntensity = (intensity: Intensity): string =>
+	`${String(intensity)} out of ${String(MAX_INTENSITY)}`;
 
 export const formatIntensity = (intensity: Intensity): string =>
 	INTENSITY_SYMBOL.repeat(intensity);
