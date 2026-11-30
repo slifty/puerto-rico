@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Luquillo Beach",
+	"description": "Play in the calm water at a beach with palm trees, protected by a reef.",
+	"url": "https://www.discoverpuertorico.com/article/best-beaches-families",
+	"region": "east",
+	"estimatedCostDollars": 15,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

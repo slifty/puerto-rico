@@ -1,0 +1,10 @@
+{
+	"name": "Boating to Cayo Caracoles",
+	"description": "Take a boat from La Parguera to swim and play around the mangroves.",
+	"region": "west",
+	"estimatedCostDollars": 325,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

@@ -16,13 +16,14 @@ name, without `.json`, is the activity's id.
 - `intensity`: How much energy does it take? A whole number from 1 (lowest) to 4 (highest), shown as `⚡︎` to `⚡︎⚡︎⚡︎⚡︎`.
 - `type`: What kind of activity is it? One [activity type](#activity-type).
 - `duration`: How much of a day does it use? A [duration](#duration).
-- `time`: When in the day does it happen? A [time](#time).
+- `times`: When in the day could we do it? One or more [times](#time).
 
 ## [Region](../src/lib/schemas/region.ts)
 
 Discover Puerto Rico's six tourism regions: `metro` (including San Juan),
 `north`, `south`, `east`, `west`, and `central-mountains`. We also have
-`vieques-and-culebra`, because getting there takes a ferry or flight.
+`vieques-and-culebra`, because getting there takes a ferry or flight,
+and `anywhere` for things we can do wherever we are.
 
 ## [Cost Level](../src/lib/cost.ts)
 
@@ -53,5 +54,6 @@ How much of a day to set aside: `quarter-day`, `half-day`, or `full-day`.
 
 ## [Time](../src/lib/schemas/time.ts)
 
-When in the day we'd do it: `morning`, `afternoon`, or `evening`. Use `any` if it
-doesn't matter.
+When in the day we could do it: `morning`, `afternoon`, or `evening`. List every
+time that works. The card shows `morning` and `afternoon` together as "Daytime",
+and all three as "Any Time".

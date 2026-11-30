@@ -1,0 +1,11 @@
+{
+	"name": "Visiting Flamenco Beach",
+	"description": "Take the ferry to Culebra to play on one of Puerto Rico's most famous beaches.",
+	"url": "https://puertoricodaytrips.com/flamenco-beach",
+	"region": "vieques-and-culebra",
+	"estimatedCostDollars": 110,
+	"intensity": 3,
+	"type": "water",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

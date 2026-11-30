@@ -1,0 +1,10 @@
+{
+	"name": "Cooking a Puerto Rican Dinner",
+	"description": "Shop for ingredients and cook a Puerto Rican dinner together.",
+	"region": "anywhere",
+	"estimatedCostDollars": 50,
+	"intensity": 2,
+	"type": "home",
+	"duration": "quarter-day",
+	"times": ["evening"]
+}

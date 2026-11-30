@@ -1,0 +1,11 @@
+{
+	"name": "Visiting Parque de las Ciencias",
+	"description": "Spend the day exploring a big science park in Bayamón.",
+	"url": "https://parquedelascienciaspr.com/en/",
+	"region": "metro",
+	"estimatedCostDollars": 60,
+	"intensity": 3,
+	"type": "entertainment",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

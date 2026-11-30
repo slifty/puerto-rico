@@ -1,0 +1,11 @@
+{
+	"name": "Visiting Mar Chiquita",
+	"description": "Watch the waves crash through a gap in the rocks. We can swim only if the water is very calm.",
+	"url": "https://atlasobscura.com/places/mar-chiquita",
+	"region": "north",
+	"estimatedCostDollars": 10,
+	"intensity": 2,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

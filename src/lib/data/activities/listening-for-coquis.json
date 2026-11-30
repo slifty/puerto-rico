@@ -1,0 +1,10 @@
+{
+	"name": "Listening for Coquíes",
+	"description": "Go outside after dark and listen for tiny frogs that sing their own name: ko-KEE!",
+	"region": "anywhere",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["evening"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Seeing Puerto Rican Art",
+	"description": "Pick your favorite artwork at the Museo de Arte de Puerto Rico.",
+	"url": "https://www.mapr.org/en",
+	"region": "metro",
+	"estimatedCostDollars": 60,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

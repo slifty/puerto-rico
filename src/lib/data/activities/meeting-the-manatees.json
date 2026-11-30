@@ -1,0 +1,10 @@
+{
+	"name": "Meeting the Manatees",
+	"description": "Take a small tour of the center in Bayamón that rescues manatees, and learn how it helps them. We need to book ahead.",
+	"region": "metro",
+	"estimatedCostDollars": 50,
+	"intensity": 1,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

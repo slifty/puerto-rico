@@ -1,0 +1,10 @@
+{
+	"name": "Visiting a Farm in Dorado",
+	"description": "Tour Finca Pastoreo, a farm where the animals live outside in the fields.",
+	"region": "north",
+	"estimatedCostDollars": 100,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

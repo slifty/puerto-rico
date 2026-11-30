@@ -1,0 +1,10 @@
+{
+	"name": "Boating in the Glowing Bay",
+	"description": "Take a nighttime boat ride in La Parguera to see water that glows when it moves.",
+	"region": "west",
+	"estimatedCostDollars": 275,
+	"intensity": 2,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["evening"]
+}

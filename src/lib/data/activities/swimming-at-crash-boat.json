@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Crash Boat",
+	"description": "Swim near the pier at a colorful beach with food kiosks. Winter waves can be rough, so we need to check first.",
+	"url": "https://puertoricodaytrips.com/crash-boat-beach",
+	"region": "west",
+	"estimatedCostDollars": 10,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

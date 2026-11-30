@@ -1,0 +1,11 @@
+{
+	"name": "Eating Piraguas",
+	"description": "Cool off with shaved ice covered in fruit syrup. Everyone picks a flavor!",
+	"url": "https://puertoricodaytrips.com/kids-in-old-san-juan",
+	"region": "metro",
+	"estimatedCostDollars": 20,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

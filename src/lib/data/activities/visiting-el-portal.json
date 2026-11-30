@@ -1,0 +1,11 @@
+{
+	"name": "Visiting El Portal",
+	"description": "Learn about the rainforest and walk the easy trails at El Yunque's visitor center.",
+	"url": "https://fs.usda.gov/r08/elyunque/recreation/el-portal-de-el-yunque-rainforest-center",
+	"region": "east",
+	"estimatedCostDollars": 16,
+	"intensity": 1,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

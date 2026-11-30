@@ -1,0 +1,11 @@
+{
+	"name": "Playing at the Arecibo Lighthouse",
+	"description": "Climb on a pirate ship, cool off in the splash area, and see a historic lighthouse.",
+	"url": "https://puertoricodaytrips.com/arecibo-lighthouse",
+	"region": "north",
+	"estimatedCostDollars": 54,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

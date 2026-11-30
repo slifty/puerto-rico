@@ -1,0 +1,11 @@
+{
+	"name": "Soaking in Hot Springs",
+	"description": "Relax in pools of naturally warm water in Coamo.",
+	"url": "https://www.discoverpuertorico.com/article/visit-coamo-hot-springs",
+	"region": "south",
+	"estimatedCostDollars": 10,
+	"intensity": 1,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

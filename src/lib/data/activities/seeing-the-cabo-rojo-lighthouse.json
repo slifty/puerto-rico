@@ -1,0 +1,11 @@
+{
+	"name": "Seeing the Cabo Rojo Lighthouse",
+	"description": "Visit a lighthouse near high sea cliffs, where we'll need to stay well back from the edge.",
+	"url": "https://www.discoverpuertorico.com/article/things-to-do-cabo-rojo",
+	"region": "west",
+	"estimatedCostDollars": 0,
+	"intensity": 3,
+	"type": "culture",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Touring Castillo Serrallés",
+	"description": "Explore a mansion on a hill in Ponce, with gardens and big views.",
+	"url": "https://www.discoverpuertorico.com/article/things-to-do-ponce",
+	"region": "south",
+	"estimatedCostDollars": 90,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

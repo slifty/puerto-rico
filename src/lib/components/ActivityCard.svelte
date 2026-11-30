@@ -4,6 +4,7 @@
 		formatCost,
 		formatIntensity,
 		formatLabel,
+		formatTimes,
 		formatTypeSymbol,
 	} from "../format.ts";
 	import { MAX_INTENSITY } from "../schemas/intensity.ts";
@@ -64,7 +65,7 @@
 		</div>
 		<div>
 			<dt>Time</dt>
-			<dd>{formatLabel(activity.time)}</dd>
+			<dd>{formatTimes(activity.times)}</dd>
 		</div>
 	</dl>
 </article>

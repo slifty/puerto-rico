@@ -1,0 +1,11 @@
+{
+	"name": "Feeding the Pigeons",
+	"description": "Feed the very friendly birds at Parque de las Palomas in Old San Juan.",
+	"url": "https://www.discoverpuertorico.com/profile/parque-de-las-palomas",
+	"region": "metro",
+	"estimatedCostDollars": 5,
+	"intensity": 1,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Looking for Wild Horses",
+	"description": "Take the ferry to Vieques, swim at Sun Bay, and watch for wild horses from far away.",
+	"url": "https://www.puertoricoferry.com/en/rates",
+	"region": "vieques-and-culebra",
+	"estimatedCostDollars": 70,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

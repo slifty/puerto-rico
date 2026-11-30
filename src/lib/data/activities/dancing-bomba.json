@@ -1,0 +1,10 @@
+{
+	"name": "Dancing Bomba",
+	"description": "Take a class in bomba, a Puerto Rican dance where the drummers follow the dancers.",
+	"region": "metro",
+	"estimatedCostDollars": 225,
+	"intensity": 3,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["evening"]
+}

@@ -9,7 +9,7 @@ const validActivity = {
 	intensity: 4,
 	type: "nature",
 	duration: "half-day",
-	time: "any",
+	times: ["morning", "afternoon"],
 };
 
 describe("activitySchema", () => {
@@ -49,7 +49,9 @@ describe("activitySchema", () => {
 		["a fractional intensity", { intensity: 2.5 }],
 		["an unknown type", { type: "TEST-type" }],
 		["an unknown duration", { duration: "TEST-duration" }],
-		["an unknown time", { time: "TEST-time" }],
+		["an unknown time", { times: ["TEST-time"] }],
+		["no times", { times: [] }],
+		["a repeated time", { times: ["morning", "morning"] }],
 		["a field the schema doesn't know", { done: true }],
 	])("rejects %s", (_, override) => {
 		expect(

@@ -3,6 +3,7 @@ import {
 	formatCost,
 	formatIntensity,
 	formatLabel,
+	formatTimes,
 	formatTypeSymbol,
 } from "../format.ts";
 
@@ -37,5 +38,24 @@ describe("formatLabel", () => {
 
 	it("leaves joining words in lowercase", () => {
 		expect(formatLabel("vieques-and-culebra")).toBe("Vieques and Culebra");
+	});
+});
+
+describe("formatTimes", () => {
+	it("names a single time", () => {
+		expect(formatTimes(["evening"])).toBe("Evening");
+	});
+
+	it("calls morning and afternoon daytime in either order", () => {
+		expect(formatTimes(["morning", "afternoon"])).toBe("Daytime");
+		expect(formatTimes(["afternoon", "morning"])).toBe("Daytime");
+	});
+
+	it("lists other pairs in the order they happen", () => {
+		expect(formatTimes(["evening", "afternoon"])).toBe("Afternoon or Evening");
+	});
+
+	it("calls every time any time", () => {
+		expect(formatTimes(["evening", "morning", "afternoon"])).toBe("Any Time");
 	});
 });

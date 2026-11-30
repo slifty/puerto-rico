@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Gozalandia Falls",
+	"description": "Walk to a waterfall and swim in its green pool. We can't go after heavy rain because of flash floods.",
+	"url": "https://puertoricodaytrips.com/gozalandia-falls",
+	"region": "west",
+	"estimatedCostDollars": 10,
+	"intensity": 3,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

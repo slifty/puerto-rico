@@ -1,0 +1,11 @@
+{
+	"name": "Playing at Museo del Niño",
+	"description": "Explore two floors of hands-on exhibits at a children's museum, and see the animals in the mini zoo.",
+	"url": "https://museodelninocarolina.com/",
+	"region": "metro",
+	"estimatedCostDollars": 75,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}
