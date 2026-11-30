@@ -17,7 +17,8 @@
 <style>
 	.bar {
 		display: grid;
-		grid-template-columns: repeat(3, 1fr);
+		grid-auto-columns: 1fr;
+		grid-auto-flow: column;
 		overflow: hidden;
 		border: 1.5px solid var(--ink);
 		border-radius: 0.06in;

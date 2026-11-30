@@ -1,44 +1,44 @@
 <script lang="ts">
+	import type { Filters } from "#lib/filters.ts";
 	import ActivityCard from "#lib/components/ActivityCard.svelte";
+	import DeckHeader from "#lib/components/DeckHeader.svelte";
 	import { ACTIVITIES } from "#lib/data/activities.ts";
+	import { NO_FILTERS, filterActivities } from "#lib/filters.ts";
+	import { sortActivities } from "#lib/sort.ts";
+
+	const deck = sortActivities(ACTIVITIES);
+
+	let filters = $state.raw<Filters>(NO_FILTERS);
+
+	const shown = $derived(filterActivities(deck, filters));
 </script>
 
 <svelte:head>
 	<title>Puerto Rico</title>
 </svelte:head>
 
-<header>
-	<h1>Puerto Rico</h1>
-	<p>A board game except actually it's planning our vacation</p>
-</header>
+<DeckHeader bind:filters shownCount={shown.length} totalCount={deck.length} />
 
 <main>
-	{#each ACTIVITIES as activity (activity.id)}
+	{#each shown as activity (activity.id)}
 		<ActivityCard {activity} />
+	{:else}
+		<p>No cards match. Try changing a filter.</p>
 	{/each}
 </main>
 
 <style>
-	header {
-		margin-bottom: 0.4in;
-		text-align: center;
-	}
-
-	h1 {
-		margin: 0;
-		font-family: var(--display-font);
-		font-size: 2.75rem;
-		line-height: 1.1;
-	}
-
-	header p {
-		margin: 0.1in 0 0;
-	}
-
 	main {
 		display: flex;
 		flex-wrap: wrap;
 		justify-content: center;
 		gap: 0.25in;
+		padding: 0.3in 0.25in 0.4in;
+	}
+
+	@media print {
+		main {
+			padding-top: 0;
+		}
 	}
 </style>

@@ -1,13 +1,14 @@
 <script lang="ts">
-	import { MAX_COST_LEVEL, costLevel } from "../cost.ts";
+	import { costLevel } from "../cost.ts";
 	import {
-		formatCost,
+		describeCostLevel,
+		describeIntensity,
+		formatCostLevel,
 		formatIntensity,
 		formatLabel,
 		formatTypeSymbol,
 	} from "../format.ts";
 	import { REGION_COLORS } from "../region-colors.ts";
-	import { MAX_INTENSITY } from "../schemas/intensity.ts";
 	import DurationCircle from "./DurationCircle.svelte";
 	import TimeBar from "./TimeBar.svelte";
 	import type { Activity } from "../schemas/activity.ts";
@@ -15,19 +16,16 @@
 	const { activity }: { activity: Activity } = $props();
 
 	const colors = $derived(REGION_COLORS[activity.region]);
-	const cost = $derived(formatCost(activity.estimatedCostDollars));
-	const costLabel = $derived(
-		activity.estimatedCostDollars === 0
-			? cost
-			: `${String(costLevel(activity.estimatedCostDollars))} out of ${String(MAX_COST_LEVEL)}`,
-	);
+	const level = $derived(costLevel(activity.estimatedCostDollars));
 </script>
 
 <article
 	style:--region-background={colors.background}
 	style:--region-tag={colors.tag}
 >
-	<div class="cost" role="img" aria-label="Cost: {costLabel}">{cost}</div>
+	<div class="cost" role="img" aria-label="Cost: {describeCostLevel(level)}">
+		{formatCostLevel(level)}
+	</div>
 
 	<header>
 		<h2>{activity.name}</h2>
@@ -56,7 +54,7 @@
 				<span
 					class="bolts"
 					role="img"
-					aria-label="{activity.intensity} out of {MAX_INTENSITY}"
+					aria-label={describeIntensity(activity.intensity)}
 				>
 					{formatIntensity(activity.intensity)}
 				</span>

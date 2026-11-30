@@ -58,10 +58,27 @@ src/
     ├── components/    # Svelte components
     ├── cost.ts        # Turns an estimated cost into a cost level
     ├── data/          # One JSON file per activity, loaded and validated
+    ├── filters.ts     # Filter rules, and which values are focused or dimmed
     ├── format.ts      # Turns data values into display text and symbols
     ├── region-colors.ts # Each region's card and tag colors
-    └── schemas/       # Zod schemas and their inferred types
+    ├── region-map.ts  # Map shapes from Census boundaries, and extra click areas
+    ├── ring.ts        # Works out the shapes in the activity type ring
+    ├── schemas/       # Zod schemas and their inferred types
+    └── sort.ts        # Sorts the deck by cost, region, then name
 ```
+
+## Components and Styles
+
+- **Keep rules out of components.** Logic, such as filtering, sorting, and cost
+  levels, belongs in tested modules in `src/lib`. Components call it.
+- **Parents handle layout.** A component styles what's inside it, and its parent
+  decides where it goes. Don't use `grid-area` or negative margins to fit a
+  component into another file's layout.
+- **Share styles on purpose.** `app.css` holds colors and other shared values,
+  the button reset, and the focus outline. Everything else belongs in the
+  component's own styles.
+- **Use custom properties to adjust a child's styles**, as `RegionMap` and
+  `TypeRing` do with `SvgToggle`'s `--toggle-*` properties.
 
 ## Data
 

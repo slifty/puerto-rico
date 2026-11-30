@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { MAX_COST_LEVEL, costLevel } from "../cost.ts";
+import { COST_LEVELS, MAX_COST_LEVEL, costLevel } from "../cost.ts";
 
 describe("costLevel", () => {
 	it.each([
@@ -16,5 +16,11 @@ describe("costLevel", () => {
 		[5000, MAX_COST_LEVEL],
 	])("puts $%i at level %i", (dollars, level) => {
 		expect(costLevel(dollars)).toBe(level);
+	});
+});
+
+describe("COST_LEVELS", () => {
+	it("lists every level from free up", () => {
+		expect(COST_LEVELS).toEqual([0, 1, 2, 3, 4, 5]);
 	});
 });

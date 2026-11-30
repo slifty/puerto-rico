@@ -1,18 +1,32 @@
 :root {
 	--ink: #3a3632;
 	--paper: #fdf6e3;
+	--table: #1d4f49;
+	--table-highlight: #2f7168;
+	--focus: #ffd166;
+	--dimmed-opacity: 0.35;
 	--display-font: ui-rounded, "Arial Rounded MT Bold", system-ui, sans-serif;
 }
 
 body {
 	min-height: 100vh;
-	box-sizing: border-box;
 	margin: 0;
-	padding: 0.4in 0.25in;
-	background: #1d4f49 radial-gradient(circle at top, #2f7168, #1d4f49 60rem)
+	background: var(--table)
+		radial-gradient(circle at top, var(--table-highlight), var(--table) 60rem)
 		no-repeat;
 	color: var(--paper);
 	font-family: system-ui, sans-serif;
+}
+
+button {
+	border: 0;
+	font: inherit;
+	cursor: pointer;
+}
+
+:focus-visible {
+	outline: 3px solid var(--focus);
+	outline-offset: 2px;
 }
 
 @media print {

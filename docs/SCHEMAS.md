@@ -29,6 +29,15 @@ and `anywhere` for things we can do wherever we are.
 Each region has its own [card color](../src/lib/region-colors.ts), with a bolder
 version behind its name.
 
+The [map](../src/lib/region-map.ts) combines the US Census Bureau's 2025
+[town boundaries](https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html),
+using its most detailed (1:500,000) cartographic boundary file. The coastline
+keeps that detail, but the regions are approximate. Towns are grouped by the
+Puerto Rico Tourism Company's [regions](https://tourism.pr.gov/regions/), with its
+two western regions combined. Cayey is in `central-mountains`, and Vieques and
+Culebra have their own region. Mona and Desecheo, far off the west coast, are
+left out, along with the tiniest islets. `anywhere` is a button below the map.
+
 ## [Cost Level](../src/lib/cost.ts)
 
 Worked out from `estimatedCostDollars`, never stored.
