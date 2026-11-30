@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Carolina Beach",
+	"description": "Visit a beach with lifeguards close to San Juan. The waves can be rough, especially in winter. Usually open Wednesday to Sunday.",
+	"url": "https://www.puertoricodaytrips.com/balneario-carolina",
+	"region": "metro",
+	"estimatedCostDollars": 10,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

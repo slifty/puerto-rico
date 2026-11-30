@@ -1,0 +1,11 @@
+{
+	"name": "Taking a River Boat Ride",
+	"description": "Ride a boat on the Espíritu Santo River in Río Grande. Families can join weekend trips if enough people sign up. We need to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/la-paseadora",
+	"region": "east",
+	"estimatedCostDollars": 115,
+	"intensity": 1,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

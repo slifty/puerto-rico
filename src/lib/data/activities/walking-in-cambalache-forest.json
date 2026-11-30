@@ -1,0 +1,11 @@
+{
+	"name": "Walking in Cambalache Forest",
+	"description": "Follow shady forest trails near Arecibo, then have a picnic. The road there can be rough.",
+	"url": "https://www.puertoricodaytrips.com/cambalache-forest",
+	"region": "north",
+	"estimatedCostDollars": 0,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

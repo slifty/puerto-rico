@@ -1,0 +1,11 @@
+{
+	"name": "Exploring El Yunque at Night",
+	"description": "Look and listen for rainforest animals after dark with a guide. Everyone must be at least 5. We need to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/el-yunque-night-tour",
+	"region": "east",
+	"estimatedCostDollars": 60,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["evening"]
+}

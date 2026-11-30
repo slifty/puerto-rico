@@ -1,0 +1,11 @@
+{
+	"name": "Visiting the Cemí Museum",
+	"description": "See Taíno objects in an oddly shaped museum in Jayuya. The ticket includes a historic house. Closed at lunchtime.",
+	"url": "https://www.puertoricodaytrips.com/cemi-museum",
+	"region": "central-mountains",
+	"estimatedCostDollars": 7,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

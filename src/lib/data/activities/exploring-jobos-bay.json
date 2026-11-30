@@ -1,0 +1,11 @@
+{
+	"name": "Exploring Jobos Bay",
+	"description": "Learn about the bay, walk the trails, and see old sugar mill ruins in Salinas. The visitor center is open on weekdays.",
+	"url": "https://www.puertoricodaytrips.com/aguirre-sugar-mill",
+	"region": "south",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Feeding Calves at a Dairy",
+	"description": "Feed calves and see how a family dairy works in Vega Baja. Tours are on weekends, and we need to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/martinez-dairy",
+	"region": "north",
+	"estimatedCostDollars": 66,
+	"intensity": 1,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Learning to Surf",
+	"description": "Take a private group surf lesson in Rincón. The minimum age is 8.",
+	"url": "https://tripoutside.com/browse/item:Private_Group_Surf_Lessons:i1ve5xgmsqv36kketnwd6hyennvd5x7mmvqqunzvekd8x467",
+	"region": "west",
+	"estimatedCostDollars": 120,
+	"intensity": 4,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

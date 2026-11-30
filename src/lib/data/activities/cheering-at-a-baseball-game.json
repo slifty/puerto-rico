@@ -1,0 +1,12 @@
+{
+	"name": "Cheering at a Baseball Game",
+	"description": "Cheer for a local team in one of several cities.",
+	"url": "https://www.puertoricodaytrips.com/winter-baseball",
+	"region": "anywhere",
+	"estimatedCostDollars": 24,
+	"intensity": 1,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["evening"],
+	"season": "November to January"
+}

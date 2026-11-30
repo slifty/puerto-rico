@@ -1,0 +1,11 @@
+{
+	"name": "Exploring a City Forest",
+	"description": "Explore San Patricio, a forest growing in the middle of the city. Open Wednesday to Saturday until 3:00.",
+	"url": "https://www.puertoricodaytrips.com/bosque-san-patricio",
+	"region": "metro",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

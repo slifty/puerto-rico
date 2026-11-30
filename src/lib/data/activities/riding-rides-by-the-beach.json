@@ -1,0 +1,11 @@
+{
+	"name": "Riding Rides by the Beach",
+	"description": "Try small rides, bumper cars, and a climbing wall next to a beach in Hatillo. The rides are open on weekends and some holidays.",
+	"url": "https://www.puertoricodaytrips.com/gran-parque-norte",
+	"region": "north",
+	"estimatedCostDollars": 40,
+	"intensity": 2,
+	"type": "entertainment",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

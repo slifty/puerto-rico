@@ -1,0 +1,11 @@
+{
+	"name": "Boating to Caja de Muertos",
+	"description": "Take a boat from Ponce to a wild island with beaches and trails. Tours have different age limits, so we need to ask first.",
+	"url": "https://www.puertoricodaytrips.com/isla-caja-de-muertos",
+	"region": "south",
+	"estimatedCostDollars": 550,
+	"intensity": 3,
+	"type": "water",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Playa Sardinera",
+	"description": "Play in the calm water of a sheltered cove in Hatillo.",
+	"url": "https://www.puertoricodaytrips.com/playa-sardinera-hatillo",
+	"region": "north",
+	"estimatedCostDollars": 3,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

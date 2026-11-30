@@ -1,0 +1,11 @@
+{
+	"name": "Riding a Waterfront Carousel",
+	"description": "Ride the carousel and play in the sand by San Juan Bay. The carousel usually runs on Friday, Saturday, and Sunday nights.",
+	"url": "https://www.puertoricodaytrips.com/bahia-urbana",
+	"region": "metro",
+	"estimatedCostDollars": 15,
+	"intensity": 1,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["evening"]
+}

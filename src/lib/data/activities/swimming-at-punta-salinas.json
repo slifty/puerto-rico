@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Punta Salinas",
+	"description": "Spend time at a popular local beach in Toa Baja. Usually open Wednesday to Sunday.",
+	"url": "https://www.puertoricodaytrips.com/balneario-punta-salinas",
+	"region": "north",
+	"estimatedCostDollars": 6,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

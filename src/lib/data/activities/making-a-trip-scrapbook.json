@@ -1,0 +1,10 @@
+{
+	"name": "Making a Trip Scrapbook",
+	"description": "Draw, write, and save small souvenirs so we can remember our favorite moments.",
+	"region": "anywhere",
+	"estimatedCostDollars": 15,
+	"intensity": 1,
+	"type": "home",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon", "evening"]
+}

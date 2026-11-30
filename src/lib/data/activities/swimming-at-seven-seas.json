@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Seven Seas",
+	"description": "Swim in the calm water of a small, tree-lined beach in Fajardo, protected by a reef.",
+	"url": "https://www.puertoricodaytrips.com/seven-seas-beach-fajardo",
+	"region": "east",
+	"estimatedCostDollars": 11,
+	"intensity": 2,
+	"type": "water",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

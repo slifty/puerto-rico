@@ -1,0 +1,11 @@
+{
+	"name": "Visiting a Fairytale House",
+	"description": "Take pictures outside Palacete Los Moreau, a grand old house in Moca. We can explore the grounds, but we may not be able to go inside.",
+	"url": "https://www.puertoricodaytrips.com/palacete-los-moreau",
+	"region": "west",
+	"estimatedCostDollars": 0,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

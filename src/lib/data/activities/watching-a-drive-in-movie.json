@@ -1,0 +1,11 @@
+{
+	"name": "Watching a Drive-In Movie",
+	"description": "Watch a movie from the car at the island's last drive-in, in Arecibo. Some kids' movies are in Spanish. Closed Tuesdays.",
+	"url": "https://www.puertoricodaytrips.com/arecibo-drive-in",
+	"region": "north",
+	"estimatedCostDollars": 18,
+	"intensity": 1,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["evening"]
+}

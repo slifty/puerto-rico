@@ -1,0 +1,11 @@
+{
+	"name": "Hiking to Juan Diego Falls",
+	"description": "Follow a rocky, muddy trail to an El Yunque waterfall. Wear shoes with good grip, and check that it's open first.",
+	"url": "https://www.puertoricodaytrips.com/juan-diego-falls",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

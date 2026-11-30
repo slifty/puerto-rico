@@ -1,0 +1,11 @@
+{
+	"name": "Swimming at Playa Caracas",
+	"description": "Take the ferry to Vieques and visit a white sand beach in a wildlife refuge.",
+	"url": "https://www.puertoricodaytrips.com/playa-caracas",
+	"region": "vieques-and-culebra",
+	"estimatedCostDollars": 130,
+	"intensity": 3,
+	"type": "water",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

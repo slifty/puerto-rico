@@ -1,0 +1,11 @@
+{
+	"name": "Walking Isabela's Coast",
+	"description": "Follow a path past mangroves and ocean views. We can turn back whenever we want.",
+	"url": "https://www.puertoricodaytrips.com/paseo-lineal-costero",
+	"region": "west",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

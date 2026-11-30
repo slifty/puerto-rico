@@ -1,0 +1,11 @@
+{
+	"name": "Boating on La Plata Lake",
+	"description": "Ride a pontoon boat around a lake in Naranjito. Usually runs on weekend afternoons. It's best to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/la-plata-boat",
+	"region": "central-mountains",
+	"estimatedCostDollars": 100,
+	"intensity": 1,
+	"type": "water",
+	"duration": "quarter-day",
+	"times": ["afternoon"]
+}

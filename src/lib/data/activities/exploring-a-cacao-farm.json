@@ -1,0 +1,11 @@
+{
+	"name": "Exploring a Cacao Farm",
+	"description": "See where chocolate comes from on a forest farm in Fajardo. Wear closed shoes. We need to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/hacienda-chocolat",
+	"region": "east",
+	"estimatedCostDollars": 125,
+	"intensity": 2,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

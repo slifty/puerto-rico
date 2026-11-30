@@ -1,0 +1,11 @@
+{
+	"name": "Exploring La Marquesa",
+	"description": "See colorful birds and mountain views at a forest park in Guaynabo. Ask if the cable car is running. Open Wednesday to Sunday.",
+	"url": "https://www.puertoricodaytrips.com/la-marquesa-forest-park",
+	"region": "metro",
+	"estimatedCostDollars": 50,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

@@ -1,0 +1,11 @@
+{
+	"name": "Walking to a Black Sand Beach",
+	"description": "Take the ferry to Vieques and follow a muddy path to a beach with black sand. We can't go after heavy rain.",
+	"url": "https://www.puertoricodaytrips.com/vieques-playa-negra",
+	"region": "vieques-and-culebra",
+	"estimatedCostDollars": 130,
+	"intensity": 3,
+	"type": "nature",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

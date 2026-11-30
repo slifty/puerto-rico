@@ -1,11 +1,11 @@
 {
 	"name": "Visiting Parque de las Ciencias",
-	"description": "Spend the day exploring a big science park in Bayamón.",
+	"description": "Explore rockets, dinosaurs, and a planetarium at a big science park in Bayamón. Usually open Thursday to Monday.",
 	"url": "https://parquedelascienciaspr.com/en/",
 	"region": "metro",
-	"estimatedCostDollars": 60,
+	"estimatedCostDollars": 125,
 	"intensity": 3,
 	"type": "entertainment",
-	"duration": "full-day",
+	"duration": "half-day",
 	"times": ["morning", "afternoon"]
 }

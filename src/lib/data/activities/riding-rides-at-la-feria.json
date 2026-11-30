@@ -1,0 +1,12 @@
+{
+	"name": "Riding Rides at La Feria",
+	"description": "Enjoy rides, games, shows, and lights at a big holiday carnival in San Juan.",
+	"url": "https://www.puertoricodaytrips.com/la-feria",
+	"region": "metro",
+	"estimatedCostDollars": 200,
+	"intensity": 3,
+	"type": "entertainment",
+	"duration": "quarter-day",
+	"times": ["evening"],
+	"season": "Usually December to mid-January"
+}

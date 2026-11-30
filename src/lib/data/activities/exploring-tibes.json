@@ -1,0 +1,11 @@
+{
+	"name": "Exploring Tibes",
+	"description": "Visit an ancient Indigenous site near Ponce that was uncovered by a flood. Open Tuesday to Saturday until 3:00.",
+	"url": "https://www.puertoricodaytrips.com/tibes",
+	"region": "south",
+	"estimatedCostDollars": 12,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

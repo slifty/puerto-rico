@@ -45,6 +45,10 @@
 
 	<p>{activity.description}</p>
 
+	{#if activity.season !== undefined}
+		<p class="season">Season: {activity.season}</p>
+	{/if}
+
 	<footer>
 		<div class="effort">
 			<div class="energy">
@@ -130,6 +134,12 @@
 		margin: 0.1in 0;
 		font-size: 0.875rem;
 		line-height: 1.3;
+	}
+
+	.season {
+		margin-top: 0;
+		font-size: 0.75rem;
+		font-style: italic;
 	}
 
 	footer {

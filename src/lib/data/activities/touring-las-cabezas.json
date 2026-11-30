@@ -1,0 +1,11 @@
+{
+	"name": "Touring Las Cabezas",
+	"description": "Ride a tram past mangroves and beaches at a nature reserve in Fajardo. Tours are on Fridays and Saturdays. We need to book ahead.",
+	"url": "https://www.puertoricodaytrips.com/las-cabezas-de-san-juan-nature-reserve",
+	"region": "east",
+	"estimatedCostDollars": 60,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

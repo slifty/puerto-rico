@@ -1,0 +1,11 @@
+{
+	"name": "Taking a Boat Trip to Culebra",
+	"description": "Ride a fast boat from Fajardo to snorkel and play on the beach. Lunch is included! The ride there can be bumpy.",
+	"url": "https://www.puertoricodaytrips.com/culebra-east-island-excursions",
+	"region": "vieques-and-culebra",
+	"estimatedCostDollars": 645,
+	"intensity": 3,
+	"type": "water",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

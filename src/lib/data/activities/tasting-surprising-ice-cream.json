@@ -1,0 +1,11 @@
+{
+	"name": "Tasting Surprising Ice Cream",
+	"description": "Dare each other to try the strangest flavors at an ice cream shop in Lares.",
+	"url": "https://www.puertoricodaytrips.com/lares-ice-cream",
+	"region": "west",
+	"estimatedCostDollars": 20,
+	"intensity": 1,
+	"type": "food",
+	"duration": "quarter-day",
+	"times": ["afternoon"]
+}

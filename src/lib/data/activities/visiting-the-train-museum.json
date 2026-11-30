@@ -1,0 +1,11 @@
+{
+	"name": "Visiting the Train Museum",
+	"description": "See and touch pieces of Puerto Rico's old trains in Isabela. Open on weekends.",
+	"url": "https://www.puertoricodaytrips.com/isabela-train",
+	"region": "west",
+	"estimatedCostDollars": 25,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}

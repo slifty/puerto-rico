@@ -1,0 +1,11 @@
+{
+	"name": "Exploring Humacao Nature Reserve",
+	"description": "Look for birds and iguanas, and find old bunkers along the trails. We can't swim at this beach. Closed Mondays.",
+	"url": "https://www.puertoricodaytrips.com/humacao-nature-reserve",
+	"region": "east",
+	"estimatedCostDollars": 0,
+	"intensity": 2,
+	"type": "nature",
+	"duration": "half-day",
+	"times": ["morning", "afternoon"]
+}

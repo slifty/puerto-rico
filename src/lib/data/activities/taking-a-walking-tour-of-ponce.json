@@ -1,0 +1,11 @@
+{
+	"name": "Taking a Walking Tour of Ponce",
+	"description": "Hear stories about Ponce on an easy two-hour walk with a guide.",
+	"url": "https://www.puertoricodaytrips.com/isla-caribe-ponce",
+	"region": "south",
+	"estimatedCostDollars": 67,
+	"intensity": 2,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning"]
+}

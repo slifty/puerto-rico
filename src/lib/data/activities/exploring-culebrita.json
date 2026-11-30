@@ -1,0 +1,11 @@
+{
+	"name": "Exploring Culebrita",
+	"description": "Take a ferry to Culebra, then a water taxi to a tiny island where no one lives. It has beaches and turtles, but no lifeguards or bathrooms.",
+	"url": "https://www.puertoricodaytrips.com/culebrita",
+	"region": "vieques-and-culebra",
+	"estimatedCostDollars": 340,
+	"intensity": 4,
+	"type": "nature",
+	"duration": "full-day",
+	"times": ["morning", "afternoon"]
+}

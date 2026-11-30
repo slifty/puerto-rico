@@ -1,0 +1,11 @@
+{
+	"name": "Visiting the Coffee Museum",
+	"description": "Learn the story of Puerto Rican coffee in Ciales. Tours are usually on weekends, so we need to call first.",
+	"url": "https://www.puertoricodaytrips.com/ciales-coffee-museum",
+	"region": "central-mountains",
+	"estimatedCostDollars": 20,
+	"intensity": 1,
+	"type": "culture",
+	"duration": "quarter-day",
+	"times": ["morning", "afternoon"]
+}
