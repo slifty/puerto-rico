@@ -4,6 +4,7 @@ import {
 	MAPPED_REGIONS,
 	REGION_MAP_VIEW_BOX,
 	REGION_PATHS,
+	regionViewBox,
 } from "../region-map.ts";
 
 const pointsIn = (path: string) =>
@@ -39,6 +40,19 @@ describe("REGION_PATHS", () => {
 		expect(top).toBeGreaterThanOrEqual(0);
 		expect(right).toBeLessThanOrEqual(mapWidth);
 		expect(bottom).toBeLessThanOrEqual(mapHeight);
+	});
+});
+
+describe("regionViewBox", () => {
+	it.each(MAPPED_REGIONS)("fits tightly around %s", (region) => {
+		const { left, right, top, bottom } = boundsOf(REGION_PATHS[region]);
+		const [x = 0, y = 0, width = 0, height = 0] = regionViewBox(region)
+			.split(" ")
+			.map(Number);
+		expect(x).toBe(left);
+		expect(y).toBe(top);
+		expect(x + width).toBeCloseTo(right);
+		expect(y + height).toBeCloseTo(bottom);
 	});
 });
 

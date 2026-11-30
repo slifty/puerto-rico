@@ -6,8 +6,9 @@ import type { Intensity } from "./schemas/intensity.ts";
 import type { Time } from "./schemas/time.ts";
 
 const FREE_LABEL = "Free";
-const COST_SYMBOL = "$";
-const INTENSITY_SYMBOL = "⚡︎";
+export const ANYWHERE_SYMBOL = "🌐";
+export const COST_SYMBOL = "$";
+export const INTENSITY_SYMBOL = "⚡︎";
 
 const TYPE_SYMBOLS: Readonly<Record<ActivityType, string>> = {
 	nature: "🌲",
