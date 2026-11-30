@@ -17,6 +17,7 @@ name, without `.json`, is the activity's id.
 - `type`: What kind of activity is it? One [activity type](#activity-type).
 - `duration`: How much of a day does it use? A [duration](#duration).
 - `times`: When in the day could we do it? One or more [times](#time).
+- `season`: If it only happens for part of the year, when is that? The card shows it in italics below the description. Leave it out for year-round activities, and never use our travel dates.
 
 ## [Region](../src/lib/schemas/region.ts)
 

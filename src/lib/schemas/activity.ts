@@ -15,6 +15,7 @@ export const activitySchema = z.strictObject({
 	type: activityTypeSchema,
 	duration: durationSchema,
 	times: timesSchema,
+	season: z.string().min(1).optional(),
 });
 
 export type Activity = z.infer<typeof activitySchema>;

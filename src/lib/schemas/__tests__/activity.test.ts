@@ -22,6 +22,11 @@ describe("activitySchema", () => {
 		expect(activitySchema.parse(activity)).toEqual(activity);
 	});
 
+	it("accepts an activity with a season", () => {
+		const activity = { ...validActivity, season: "TEST season" };
+		expect(activitySchema.parse(activity)).toEqual(activity);
+	});
+
 	it("accepts a free activity", () => {
 		expect(
 			activitySchema.safeParse({ ...validActivity, estimatedCostDollars: 0 })
@@ -51,6 +56,7 @@ describe("activitySchema", () => {
 		["an unknown duration", { duration: "TEST-duration" }],
 		["an unknown time", { times: ["TEST-time"] }],
 		["no times", { times: [] }],
+		["an empty season", { season: "" }],
 		["a repeated time", { times: ["morning", "morning"] }],
 		["a field the schema doesn't know", { done: true }],
 	])("rejects %s", (_, override) => {
