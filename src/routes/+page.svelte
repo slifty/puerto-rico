@@ -7,8 +7,10 @@
 	<title>Puerto Rico</title>
 </svelte:head>
 
-<h1>Puerto Rico</h1>
-<p>A board game except actually it's planning our vacation</p>
+<header>
+	<h1>Puerto Rico</h1>
+	<p>A board game except actually it's planning our vacation</p>
+</header>
 
 <main>
 	{#each ACTIVITIES as activity (activity.id)}
@@ -17,9 +19,26 @@
 </main>
 
 <style>
+	header {
+		margin-bottom: 0.4in;
+		text-align: center;
+	}
+
+	h1 {
+		margin: 0;
+		font-family: var(--display-font);
+		font-size: 2.75rem;
+		line-height: 1.1;
+	}
+
+	header p {
+		margin: 0.1in 0 0;
+	}
+
 	main {
 		display: flex;
 		flex-wrap: wrap;
+		justify-content: center;
 		gap: 0.25in;
 	}
 </style>
